@@ -1072,6 +1072,24 @@
 
   .page-footer .heart { color: var(--c3); }
 
+  .page-footer .privacy-note {
+    flex-basis: 100%;
+    margin: 6px 0 0;
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    line-height: 1.6;
+  }
+
+  .page-footer .privacy-note a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  .page-footer .privacy-note a:hover { color: var(--fg); }
+
   /* ============ LIGHTBOX ============ */
   .lightbox {
     position: fixed;
@@ -1498,6 +1516,10 @@
       <span data-i18n="footerRight">Made with</span>
       <span class="heart">♥</span>
       <span data-i18n="footerRight2">in Monopoli</span>
+      <p class="privacy-note">
+        <span data-i18n="privacyText">Privacy: statistiche di visita anonime con</span>
+        <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">GoatCounter</a><span data-i18n="privacyText2">, senza cookie e senza salvare dati personali.</span>
+      </p>
     </div>
 
   </main>
@@ -1653,7 +1675,9 @@
         contactsCta: 'Entra nella community WhatsApp',
         contactsInstagram: 'Seguici su Instagram',
         footerRight: 'Made with',
-        footerRight2: 'in Monopoli'
+        footerRight2: 'in Monopoli',
+        privacyText: 'Privacy: statistiche di visita anonime con',
+        privacyText2: ', senza cookie e senza salvare dati personali.'
       },
       en: {
         navAbout: 'About us',
@@ -1676,7 +1700,9 @@
         contactsCta: 'Join our WhatsApp community',
         contactsInstagram: 'Follow us on Instagram',
         footerRight: 'Made with',
-        footerRight2: 'in Monopoli'
+        footerRight2: 'in Monopoli',
+        privacyText: 'Privacy: anonymous visit statistics with',
+        privacyText2: ', no cookies and no personal data stored.'
       }
     };
 
